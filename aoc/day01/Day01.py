@@ -16,7 +16,7 @@ class Day01(Day):
             counts[n] = counts.get(n, 0) + 1
 
         counts = sorted(counts, key=counts.get, reverse=order)[:3]
-        return reduce(mul, counts[:3], 1)
+        return reduce(mul, counts, 1)
 
 
     def run1(self):
