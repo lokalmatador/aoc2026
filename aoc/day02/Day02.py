@@ -30,12 +30,6 @@ class Day02(Day):
         for i in self.convert(self.lines):
             counts[i] = counts.get(i, 0) + 1
 
-        distances = {}
-        for i, v in enumerate(list(locations)):
-            distances[v] = {
-                locations[j]: (j - i) % 6 for j in range(6) if i != j
-            }
-
         cur = 'r'
         distance = counts.pop(cur) * len(locations)
         while counts:
