@@ -47,6 +47,7 @@ class Day09(Day):
 
         return sum(COST[v] * (1 + r + 1000 * c)  for (r, c), v in grid.items() if v in COST)
 
+
     def solve(self, grid):
         cells = {p for p, v in grid.items() if v != '#'}
         nb = lambda p, d: (p[0] + DIRS[d][0], p[1] + DIRS[d][1])
